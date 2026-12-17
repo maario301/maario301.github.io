@@ -1,0 +1,75 @@
+# Portfolio de Mario Monzón Peso
+
+Web personal de Mario Monzón Peso, desarrollador de aplicaciones multiplataforma (DAM): perfil, stack, proyectos (VenoMap, TriGames), experiencia, formación, certificaciones y contacto.
+
+Es la segunda versión del portfolio publicado en <https://mariomonzonportfolio.netlify.app>. Mantiene la misma información, actualizada con el CV general, y cambia por completo el diseño.
+
+## Características
+
+- Sitio estático: HTML, CSS y JavaScript sin dependencias ni proceso de build.
+- Responsive (móvil, tablet y escritorio).
+- Modo claro y oscuro (respeta la preferencia del sistema y recuerda la elección).
+- Español e inglés con un botón (también con `?lang=en` o `?lang=es` en la URL).
+- Accesible: HTML semántico, enlace para saltar al contenido, navegación por teclado, foco visible, textos alternativos y contraste AA.
+- SEO básico: metadatos, Open Graph y datos estructurados (`Person`).
+- Sin fuentes ni scripts de terceros: todo se sirve desde el propio sitio.
+
+## Estructura
+
+```text
+index.html              Página única con todo el contenido en español
+assets/css/styles.css   Estilos y temas (variables CSS)
+assets/js/i18n.js       Textos en inglés
+assets/js/main.js       Tema, idioma, menú móvil y sección activa
+assets/img/             Foto, capturas de los proyectos, favicon e imagen Open Graph
+assets/video/           Vídeo de demostración de VenoMap
+assets/cv/              CV en PDF (español e inglés)
+screenshots/            Capturas de la web (no forman parte del sitio)
+netlify.toml            Configuración de Netlify (publica la raíz, sin build)
+```
+
+## Verlo en local
+
+Basta con abrir `index.html` en el navegador. Si prefieres un servidor local:
+
+```bash
+python -m http.server 8000
+# y abre http://localhost:8000
+```
+
+## Editar el contenido
+
+- Los textos en español están en `index.html`. Cada texto traducible lleva un atributo `data-i18n="clave"`.
+- La traducción al inglés de cada clave está en `assets/js/i18n.js`. Si cambias un texto en español, cambia también su clave en inglés.
+- Para actualizar el CV, sustituye los PDF de `assets/cv/` manteniendo los nombres de archivo.
+- El teléfono no se muestra en la web a propósito (solo aparece dentro del PDF del CV).
+
+## Desplegar en Netlify (sustituyendo el sitio actual)
+
+Opción A, arrastrando la carpeta:
+
+1. Entra en <https://app.netlify.com>, abre el sitio `mariomonzonportfolio` y ve a **Deploys**.
+2. Arrastra la carpeta del proyecto (sin `screenshots/` si quieres ahorrar espacio) a la zona «Drag and drop your site output folder here».
+3. Comprueba <https://mariomonzonportfolio.netlify.app>. Si algo falla, en **Deploys** puedes volver a publicar el deploy anterior.
+
+Opción B, enlazando el repositorio de GitHub:
+
+1. En el sitio de Netlify: **Site configuration → Build & deploy → Link repository** y elige este repositorio (Netlify puede leer repositorios privados).
+2. Deja el comando de build vacío y `.` como directorio de publicación (ya lo indica `netlify.toml`).
+3. A partir de ahí, cada `git push` a `main` publica la web.
+
+Opción C, con la CLI:
+
+```bash
+npx netlify-cli login
+npx netlify-cli link        # elige el sitio mariomonzonportfolio
+npx netlify-cli deploy --prod --dir .
+```
+
+## Desplegar en GitHub Pages
+
+1. GitHub Pages en repositorios privados requiere un plan de pago; con una cuenta gratuita hay que hacer público el repositorio: `gh repo edit --visibility public --accept-visibility-change-consequences`.
+2. En GitHub: **Settings → Pages → Build and deployment → Deploy from a branch**, rama `main` y carpeta `/ (root)`.
+3. La web quedará en `https://maario301.github.io/<nombre-del-repositorio>/`. Todas las rutas son relativas, así que funciona en un subdirectorio sin cambios.
+
+Si se publica en una URL distinta de la de Netlify, actualiza en `index.html` las etiquetas `canonical`, `og:url` y `og:image`, y el campo `url` de los datos estructurados.
