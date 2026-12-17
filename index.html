@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mario Monzón Peso | Full Stack Developer Junior (DAM)</title>
+  <meta name="description" content="Portfolio de Mario Monzón Peso, desarrollador de aplicaciones multiplataforma (DAM). Java, Kotlin, Python y AWS. Proyectos, experiencia, certificaciones y contacto.">
+  <meta name="author" content="Mario Monzón Peso">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f7f7f4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1413" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://mariomonzonportfolio.netlify.app/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:site_name" content="Mario Monzón Peso">
+  <meta property="og:title" content="Mario Monzón Peso | Full Stack Developer Junior (DAM)">
+  <meta property="og:description" content="Desarrollador de aplicaciones multiplataforma. Java, Kotlin, Python y AWS. Proyectos, experiencia y certificaciones.">
+  <meta property="og:url" content="https://mariomonzonportfolio.netlify.app/">
+  <meta property="og:image" content="https://mariomonzonportfolio.netlify.app/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <script>
+    /* Tema e idioma antes de pintar, para evitar parpadeos */
+    (function () {
+      var d = document.documentElement;
+      try {
+        var t = localStorage.getItem('theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        d.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mario Monzón Peso",
+    "jobTitle": "Full Stack Developer Junior",
+    "url": "https://mariomonzonportfolio.netlify.app/",
+    "email": "mailto:mario.monzon.peso@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Alcorcón", "addressRegion": "Madrid", "addressCountry": "ES" },
+    "sameAs": [
+      "https://www.linkedin.com/in/mario-monz%C3%B3n-peso-046649241/",
+      "https://github.com/maario301"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#contenido" data-i18n="skip">Saltar al contenido</a>
+
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="brand" aria-label="Mario Monzón Peso, inicio" data-i18n-aria="brandAria">
+        <span class="brand__mark" aria-hidden="true">MM</span>
+        <span class="brand__name">Mario Monzón</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Principal" data-i18n-aria="navAria">
+        <ul class="nav__list">
+          <li><a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a></li>
+          <li><a href="#stack" data-i18n="nav.stack">Stack</a></li>
+          <li><a href="#proyectos" data-i18n="nav.projects">Proyectos</a></li>
+          <li><a href="#experiencia" data-i18n="nav.experience">Experiencia</a></li>
+          <li><a href="#formacion" data-i18n="nav.education">Formación</a></li>
+          <li><a href="#contacto" data-i18n="nav.contact">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button type="button" class="icon-btn lang-btn" id="lang-toggle" aria-label="Switch to English" title="Switch to English">
+          <span id="lang-label">EN</span>
+        </button>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Cambiar a modo oscuro" title="Cambiar tema">
+          <svg class="icon icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a7 7 0 1 0 10.5 10.5Z"/></svg>
+          <svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        </button>
+        <button type="button" class="icon-btn nav-toggle" id="nav-toggle" aria-controls="nav" aria-expanded="false" aria-label="Abrir menú">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="hero.location">Alcorcón, Madrid</span></p>
+          <h1 class="hero__title">
+            <span data-i18n="hero.hello">Hola, soy</span> <span class="accent">Mario</span>.<br>
+            <span data-i18n="hero.role">Desarrollador de aplicaciones multiplataforma.</span>
+          </h1>
+          <p class="hero__lead" data-i18n="hero.lead">Full Stack Developer Junior (DAM). Trabajo tanto en backend como en frontend, con un enfoque principal en Java y Kotlin.</p>
+          <ul class="hero__stack" aria-label="Tecnologías principales" data-i18n-aria="hero.stackAria">
+            <li>Java</li><li>Kotlin</li><li>Python</li><li>AWS</li>
+          </ul>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#contacto" data-i18n="hero.contact">Contactar</a>
+            <a class="btn btn--ghost" id="cv-link" href="assets/cv/CV_Mario_Monzon_Peso.pdf" download>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14"/></svg>
+              <span data-i18n="hero.cv">Descargar CV</span>
+            </a>
+          </div>
+          <ul class="social">
+            <li><a href="https://www.linkedin.com/in/mario-monz%C3%B3n-peso-046649241/" rel="noopener me" target="_blank">
+              <svg class="icon icon--fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.6h.06c.53-1 1.83-1.9 3.76-1.9 4 0 4.88 2.5 4.88 5.9V21h-4v-4.9c0-1.3-.03-3-1.9-3s-2.1 1.4-2.1 2.9V21h-4V9.75Z"/></svg>
+              LinkedIn</a></li>
+            <li><a href="https://github.com/maario301" rel="noopener me" target="_blank">
+              <svg class="icon icon--fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+              GitHub</a></li>
+            <li><a href="mailto:mario.monzon.peso@gmail.com">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+              Email</a></li>
+          </ul>
+        </div>
+
+        <div class="hero__photo">
+          <picture>
+            <source srcset="assets/img/mario.webp" type="image/webp">
+            <img src="assets/img/mario.jpg" width="640" height="800" alt="Retrato de Mario Monzón Peso" data-i18n-alt="hero.photoAlt" fetchpriority="high">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section class="section" id="sobre-mi" aria-labelledby="h-about">
+      <div class="container section__grid">
+        <header class="section__head">
+          <p class="section__num" aria-hidden="true">01</p>
+          <h2 id="h-about" data-i18n="about.title">Sobre mí</h2>
+        </header>
+        <div class="section__body prose">
+          <p class="lead" data-i18n="about.p1">Desarrollador de Aplicaciones Multiplataforma (DAM) proactivo, organizado y con buena capacidad de trabajo en equipo. Trabajo tanto en backend como en frontend, con un enfoque principal en Java y Kotlin.</p>
+          <p data-i18n="about.p2">Tengo experiencia en el diseño de APIs RESTful con autenticación JWT, desarrollo de aplicaciones móviles con Kotlin y uso de infraestructura cloud en Amazon Web Services (AWS) con certificación oficial.</p>
+          <p data-i18n="about.p3">Soy una persona responsable, buen compañero de equipo y con buenas relaciones interpersonales. Mi objetivo es incorporarme al mercado laboral en el sector informático como desarrollador de aplicaciones multiplataforma.</p>
+          <dl class="facts">
+            <div><dt data-i18n="about.f1t">Idiomas</dt><dd data-i18n="about.f1d">Español (nativo) · Inglés C1 (Certificado Oxford, 2026)</dd></div>
+            <div><dt data-i18n="about.f2t">Intereses</dt><dd data-i18n="about.f2d">Inteligencia Artificial, Web3 y criptomonedas</dd></div>
+            <div><dt data-i18n="about.f3t">Ubicación</dt><dd data-i18n="about.f3d">Alcorcón, Madrid</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section class="section" id="stack" aria-labelledby="h-stack">
+      <div class="container section__grid">
+        <header class="section__head">
+          <p class="section__num" aria-hidden="true">02</p>
+          <h2 id="h-stack" data-i18n="stack.title">Stack</h2>
+          <p class="section__sub" data-i18n="stack.sub">Competencias técnicas</p>
+        </header>
+        <div class="section__body stack">
+          <div class="stack__group">
+            <h3 data-i18n="stack.g1">Lenguajes de programación</h3>
+            <ul class="chips"><li class="chip--main">Java</li><li class="chip--main">Kotlin</li><li class="chip--main">Python</li><li>SQL</li><li>XML</li><li>Dart</li><li>HTML</li><li>CSS</li></ul>
+          </div>
+          <div class="stack__group">
+            <h3 data-i18n="stack.g2">Frameworks y librerías</h3>
+            <ul class="chips"><li class="chip--main">Spring Boot</li><li>Angular</li><li>JPA</li><li>Hibernate</li><li>JDBC</li><li>Jetpack Compose</li><li>REST APIs</li><li>JWT</li><li>FastAPI</li><li>Django</li><li>Flask</li><li>Flutter</li><li>Unity</li></ul>
+          </div>
+          <div class="stack__group">
+            <h3 data-i18n="stack.g3">Bases de datos</h3>
+            <ul class="chips"><li>MySQL</li><li>MongoDB</li><li>Oracle</li><li>phpMyAdmin</li></ul>
+          </div>
+          <div class="stack__group">
+            <h3 data-i18n="stack.g4">Cloud</h3>
+            <ul class="chips"><li class="chip--main">AWS</li><li>Vercel</li></ul>
+          </div>
+          <div class="stack__group">
+            <h3 data-i18n="stack.g5">Herramientas de Java y de API</h3>
+            <ul class="chips"><li>Maven</li><li>Gradle</li><li>Postman</li><li>Swagger</li></ul>
+          </div>
+          <div class="stack__group">
+            <h3 data-i18n="stack.g6">Herramientas y entornos de desarrollo</h3>
+            <ul class="chips"><li>Git</li><li>GitHub</li><li>Docker</li><li>IntelliJ IDEA (JetBrains)</li><li>Android Studio</li><li>Linux</li><li>Visual Studio</li><li>VirtualBox</li><li>Figma</li><li>Apache NetBeans</li><li>WordPress</li><li data-i18n="stack.excel">Excel avanzado</li></ul>
+          </div>
+          <div class="stack__group stack__group--wide">
+            <h3 data-i18n="stack.g7">Conceptos y metodologías</h3>
+            <ul class="chips"><li data-i18n="stack.c1">Programación Orientada a Objetos (POO)</li><li data-i18n="stack.c2">Programación concurrente (Threads)</li><li data-i18n="stack.c3">Microservicios</li><li data-i18n="stack.c4">Arquitectura REST</li><li>CI/CD</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section class="section" id="proyectos" aria-labelledby="h-projects">
+      <div class="container">
+        <header class="section__head section__head--row">
+          <p class="section__num" aria-hidden="true">03</p>
+          <h2 id="h-projects" data-i18n="projects.title">Proyectos</h2>
+        </header>
+
+        <article class="project project--featured" aria-labelledby="h-venomap">
+          <div class="project__info">
+            <p class="tag" data-i18n="venomap.tag">Proyecto destacado · TFG de DAM</p>
+            <h3 id="h-venomap">VenoMap</h3>
+            <p class="project__lead" data-i18n="venomap.lead">Identificación de animales venenosos y mapa comunitario de avistamientos.</p>
+            <p data-i18n="venomap.desc">Solución integral (end-to-end) desarrollada como Trabajo de Fin de Grado. Combina Inteligencia Artificial embebida en el dispositivo móvil, una API RESTful para la gestión de datos y un mapa interactivo comunitario para registrar y consultar avistamientos de fauna venenosa.</p>
+            <ul class="features">
+              <li><strong data-i18n="venomap.f1t">Clasificación de especies con IA.</strong> <span data-i18n="venomap.f1d">Foto con la cámara o desde la galería; un modelo TensorFlow Lite hace la inferencia en el propio dispositivo.</span></li>
+              <li><strong data-i18n="venomap.f2t">Catálogo y fichas detalladas.</strong> <span data-i18n="venomap.f2d">Nombre científico, nivel de peligrosidad, hábitat y curiosidades de cada especie, servidos por el backend.</span></li>
+              <li><strong data-i18n="venomap.f3t">Mapa comunitario geolocalizado.</strong> <span data-i18n="venomap.f3d">Los usuarios autenticados registran avistamientos con su ubicación y consultan los de la comunidad.</span></li>
+              <li><strong data-i18n="venomap.f4t">Autenticación y gestión de usuarios.</strong> <span data-i18n="venomap.f4d">Registro, inicio de sesión, gestión de tokens e historial de actividad.</span></li>
+            </ul>
+            <ul class="chips chips--sm" aria-label="Tecnologías de VenoMap" data-i18n-aria="venomap.techAria">
+              <li>Kotlin</li><li>Android SDK</li><li>TensorFlow Lite</li><li>Python</li><li>Django</li><li>Django REST Framework</li><li>Jupyter Notebook</li>
+            </ul>
+            <div class="project__links">
+              <a class="btn btn--primary" href="https://github.com/maario301/TFG--Mario-Monzon" target="_blank" rel="noopener">
+                <svg class="icon icon--fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+                <span data-i18n="venomap.repo">Ver código en GitHub</span>
+              </a>
+            </div>
+          </div>
+
+          <figure class="project__video">
+            <div class="phone">
+              <video controls preload="none" playsinline poster="assets/img/venomap-poster.jpg" width="474" height="1088" aria-label="Vídeo de demostración de VenoMap" data-i18n-aria="venomap.videoAria">
+                <source src="assets/video/venomap-demo.mp4" type="video/mp4">
+                <a href="assets/video/venomap-demo.mp4" data-i18n="venomap.videoFallback">Descargar el vídeo de demostración</a>
+              </video>
+            </div>
+            <figcaption data-i18n="venomap.videoCap">Demostración de la aplicación (1 min 46 s)</figcaption>
+          </figure>
+
+          <ul class="shots" aria-label="Capturas de VenoMap" data-i18n-aria="venomap.shotsAria">
+            <li><figure><img src="assets/img/venomap-login.webp" width="474" height="1010" loading="lazy" alt="Pantalla de inicio de sesión de VenoMap" data-i18n-alt="venomap.s1alt"><figcaption data-i18n="venomap.s1">Inicio de sesión</figcaption></figure></li>
+            <li><figure><img src="assets/img/venomap-inicio.webp" width="474" height="1010" loading="lazy" alt="Pantalla de inicio con botón de emergencia 112 y estadísticas de avistamientos" data-i18n-alt="venomap.s2alt"><figcaption data-i18n="venomap.s2">Inicio y estadísticas</figcaption></figure></li>
+            <li><figure><img src="assets/img/venomap-ficha.webp" width="474" height="1010" loading="lazy" alt="Ficha de una especie con descripción, síntomas y tratamiento" data-i18n-alt="venomap.s3alt"><figcaption data-i18n="venomap.s3">Ficha de especie</figcaption></figure></li>
+            <li><figure><img src="assets/img/venomap-mapa.webp" width="474" height="1010" loading="lazy" alt="Mapa de avistamientos con marcadores de la comunidad" data-i18n-alt="venomap.s4alt"><figcaption data-i18n="venomap.s4">Mapa de avistamientos</figcaption></figure></li>
+          </ul>
+        </article>
+
+        <article class="project project--secondary" aria-labelledby="h-trigames">
+          <div class="project__info">
+            <p class="tag" data-i18n="trigames.tag">Aplicación de escritorio</p>
+            <h3 id="h-trigames">TriGames</h3>
+            <p data-i18n="trigames.desc">Colección de tres minijuegos de escritorio reunidos en un mismo menú, con acceso a un ranking: Tres en Raya, Serpiente y Flappy Bird.</p>
+          </div>
+          <ul class="games" aria-label="Capturas de TriGames" data-i18n-aria="trigames.shotsAria">
+            <li><figure><img src="assets/img/trigames-menu.webp" width="811" height="853" loading="lazy" alt="Menú principal de TriGames con los tres juegos y el botón de ranking" data-i18n-alt="trigames.g1alt"><figcaption data-i18n="trigames.g1">Menú principal</figcaption></figure></li>
+            <li><figure><img src="assets/img/trigames-tres-en-raya.webp" width="368" height="546" loading="lazy" alt="Partida de Tres en Raya" data-i18n-alt="trigames.g2alt"><figcaption data-i18n="trigames.g2">Tres en Raya</figcaption></figure></li>
+            <li><figure><img src="assets/img/trigames-serpiente.webp" width="600" height="629" loading="lazy" alt="Partida de Serpiente" data-i18n-alt="trigames.g3alt"><figcaption data-i18n="trigames.g3">Serpiente</figcaption></figure></li>
+            <li><figure><img src="assets/img/trigames-flappy-bird.webp" width="363" height="674" loading="lazy" alt="Partida de Flappy Bird" data-i18n-alt="trigames.g4alt"><figcaption>Flappy Bird</figcaption></figure></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCIA -->
+    <section class="section" id="experiencia" aria-labelledby="h-exp">
+      <div class="container section__grid">
+        <header class="section__head">
+          <p class="section__num" aria-hidden="true">04</p>
+          <h2 id="h-exp" data-i18n="exp.title">Experiencia</h2>
+        </header>
+        <ol class="timeline section__body">
+          <li class="timeline__item">
+            <p class="timeline__date"><time datetime="2026-03">03/2026</time> – <time datetime="2026-06">06/2026</time></p>
+            <h3><span data-i18n="exp.j1role">Desarrollador de Aplicaciones</span> <span class="at">· TEIDE IV</span></h3>
+            <p class="timeline__meta" data-i18n="exp.j1meta">Prácticas · 420 h</p>
+            <ul>
+              <li data-i18n="exp.j1a">Diseño de base de datos relacional.</li>
+              <li data-i18n="exp.j1b">Desarrollo de API RESTful con autenticación JWT.</li>
+              <li data-i18n="exp.j1c">Despliegue de la aplicación en Vercel.</li>
+            </ul>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__date"><time datetime="2025-03">03/2025</time> – <time datetime="2025-04">04/2025</time></p>
+            <h3><span data-i18n="exp.j2role">Desarrollador Web</span> <span class="at">· Hyundai</span></h3>
+            <p class="timeline__meta" data-i18n="exp.j2meta">Prácticas · 80 h</p>
+            <ul>
+              <li data-i18n="exp.j2a">Desarrollo de landing page y WordPress.</li>
+              <li data-i18n="exp.j2b">Análisis SEO y análisis de accesibilidad web.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FORMACIÓN Y CERTIFICACIONES -->
+    <section class="section" id="formacion" aria-labelledby="h-edu">
+      <div class="container section__grid">
+        <header class="section__head">
+          <p class="section__num" aria-hidden="true">05</p>
+          <h2 id="h-edu" data-i18n="edu.title">Formación y certificaciones</h2>
+        </header>
+        <div class="section__body">
+          <ol class="timeline">
+            <li class="timeline__item">
+              <p class="timeline__date">2024 – 2026</p>
+              <h3 data-i18n="edu.e1">Ciclo Formativo de Grado Superior – Desarrollo de Aplicaciones Multiplataforma (DAM)</h3>
+              <p class="timeline__meta">CDM FP</p>
+            </li>
+            <li class="timeline__item">
+              <p class="timeline__date">2023</p>
+              <h3 data-i18n="edu.e2">Bachillerato – Rama Ciencias y Tecnología</h3>
+            </li>
+          </ol>
+
+          <h3 class="subhead" id="certificaciones" data-i18n="edu.certs">Certificaciones</h3>
+          <ul class="certs">
+            <li><span class="certs__org">AWS Academy Graduate</span><span class="certs__name">Cloud Developing – Training Badge</span><span class="certs__year">2026</span></li>
+            <li><span class="certs__org">AWS Academy Graduate</span><span class="certs__name">Cloud Foundations – Training Badge</span><span class="certs__year">2025</span></li>
+            <li><span class="certs__org">MongoDB</span><span class="certs__name">Using MongoDB with Java</span><span class="certs__year">2026</span></li>
+            <li><span class="certs__org">MongoDB</span><span class="certs__name">CRUD Operations in MongoDB</span><span class="certs__year">2026</span></li>
+            <li><span class="certs__org">Oxford</span><span class="certs__name" data-i18n="edu.c5">Certificado C1 de inglés</span><span class="certs__year">2026</span></li>
+            <li class="certs__solo"><span class="certs__name">Computer Hardware Basics</span><span class="certs__year">2025</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section section--contact" id="contacto" aria-labelledby="h-contact">
+      <div class="container contact">
+        <p class="section__num" aria-hidden="true">06</p>
+        <h2 id="h-contact" data-i18n="contact.title">Contacto</h2>
+        <p class="contact__lead" data-i18n="contact.lead">¿Hablamos? Escríbeme por email o encuéntrame en LinkedIn y GitHub.</p>
+        <a class="contact__mail" href="mailto:mario.monzon.peso@gmail.com">mario.monzon.peso@gmail.com</a>
+        <div class="contact__actions">
+          <a class="btn btn--primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mario.monzon.peso@gmail.com&amp;su=Contacto%20desde%20tu%20portfolio" target="_blank" rel="noopener" data-i18n="contact.gmail">Escribir desde Gmail</a>
+          <a class="btn btn--ghost" href="https://www.linkedin.com/in/mario-monz%C3%B3n-peso-046649241/" target="_blank" rel="noopener me">LinkedIn</a>
+          <a class="btn btn--ghost" href="https://github.com/maario301" target="_blank" rel="noopener me">GitHub</a>
+          <a class="btn btn--ghost" id="cv-link-2" href="assets/cv/CV_Mario_Monzon_Peso.pdf" download data-i18n="hero.cv">Descargar CV</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; <span id="year">2026</span> Mario Monzón Peso</p>
+      <a href="#top" data-i18n="footer.top">Volver arriba</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
