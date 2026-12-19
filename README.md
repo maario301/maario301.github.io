@@ -25,7 +25,9 @@ assets/img/             Foto, capturas de los proyectos, favicon e imagen Open G
 assets/video/           Vídeo de demostración de VenoMap
 assets/cv/              CV en PDF (español e inglés)
 screenshots/            Capturas de la web (no forman parte del sitio)
-netlify.toml            Configuración de Netlify (publica la raíz, sin build)
+netlify.toml            Configuración de Netlify (publica la raíz, sin build, cabeceras de seguridad)
+404.html                Página de error propia (Netlify la usa sola)
+robots.txt, sitemap.xml SEO: indexación y versiones ES/EN
 ```
 
 ## Verlo en local
