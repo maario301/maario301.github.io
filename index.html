@@ -10,6 +10,9 @@
   <meta name="theme-color" content="#f7f7f4" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0f1413" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://mariomonzonportfolio.netlify.app/">
+  <link rel="alternate" hreflang="es" href="https://mariomonzonportfolio.netlify.app/?lang=es">
+  <link rel="alternate" hreflang="en" href="https://mariomonzonportfolio.netlify.app/?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://mariomonzonportfolio.netlify.app/">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
@@ -21,6 +24,7 @@
   <meta property="og:image" content="https://mariomonzonportfolio.netlify.app/assets/img/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mario Monzón Peso, Full Stack Developer Junior (DAM)">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
@@ -98,7 +102,7 @@
     <section class="hero">
       <div class="container hero__grid">
         <div class="hero__text">
-          <p class="eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="hero.location">Alcorcón, Madrid</span></p>
+          <p class="eyebrow"><span class="dot dot--live" aria-hidden="true"></span><span data-i18n="hero.status">Disponible para incorporarme</span><span class="eyebrow__sep" aria-hidden="true">·</span><span data-i18n="hero.location">Alcorcón, Madrid</span></p>
           <h1 class="hero__title">
             <span data-i18n="hero.hello">Hola, soy</span> <span class="accent">Mario</span>.<br>
             <span data-i18n="hero.role">Desarrollador de aplicaciones multiplataforma.</span>
@@ -259,6 +263,26 @@
             <li><figure><img src="assets/img/trigames-flappy-bird.webp" width="363" height="674" loading="lazy" alt="Partida de Flappy Bird" data-i18n-alt="trigames.g4alt"><figcaption>Flappy Bird</figcaption></figure></li>
           </ul>
         </article>
+
+        <h3 class="subhead subhead--projects" data-i18n="more.title">Otros proyectos personales</h3>
+        <div class="minis">
+          <article class="mini" aria-labelledby="h-clips">
+            <p class="tag" data-i18n="clips.tag">Automatización · IA</p>
+            <h4 id="h-clips" data-i18n="clips.title">Clips verticales automáticos</h4>
+            <p data-i18n="clips.desc">Flujo de n8n en Docker que convierte un vídeo largo en clips cortos: transcribe el audio con Whisper, un modelo de Gemini elige los momentos con más potencial y FFmpeg los recorta a formato vertical con subtítulos. Los clips se publican en TikTok a través de su API oficial con OAuth.</p>
+            <ul class="chips chips--sm" aria-label="Tecnologías del proyecto de clips" data-i18n-aria="clips.techAria">
+              <li>n8n</li><li>Docker</li><li>Whisper</li><li>Gemini API</li><li>FFmpeg</li><li>TikTok API</li>
+            </ul>
+          </article>
+          <article class="mini" aria-labelledby="h-quant">
+            <p class="tag" data-i18n="quant.tag">Datos · Python</p>
+            <h4 id="h-quant" data-i18n="quant.title">Laboratorio de backtesting</h4>
+            <p data-i18n="quant.desc">Investigación de estrategias de inversión sistemáticas sobre ETFs y criptomonedas: backtests con costes reales, separación dentro y fuera de muestra, walk-forward, simulaciones de Monte Carlo y corrección por sobreajuste (Deflated Sharpe) sobre más de 5.500 ensayos. Incluye un bot en papel que lee datos públicos de un exchange, sin claves ni dinero real.</p>
+            <ul class="chips chips--sm" aria-label="Tecnologías del laboratorio de backtesting" data-i18n-aria="quant.techAria">
+              <li>Python</li><li>pandas</li><li>NumPy</li><li>Matplotlib</li><li>REST APIs</li>
+            </ul>
+          </article>
+        </div>
       </div>
     </section>
 

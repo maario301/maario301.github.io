@@ -203,6 +203,17 @@ a:hover { color: var(--accent-strong); }
   color: var(--muted);
 }
 .dot { width: .5rem; height: .5rem; border-radius: 50%; background: var(--accent); }
+.dot--live { position: relative; background: #1f9d55; }
+.dot--live::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: inherit;
+  animation: pulse 2.4s ease-out infinite;
+}
+@keyframes pulse { from { transform: scale(1); opacity: .6; } to { transform: scale(2.8); opacity: 0; } }
+.eyebrow__sep { opacity: .6; }
 .hero__title { font-size: clamp(2.1rem, 5.4vw, 3.6rem); font-weight: 700; letter-spacing: -.03em; line-height: 1.08; }
 .accent { color: var(--accent); }
 .hero__lead { margin-top: 1.25rem; max-width: 36rem; font-size: clamp(1.02rem, 1.6vw, 1.15rem); color: var(--muted); }
@@ -265,9 +276,10 @@ a:hover { color: var(--accent-strong); }
 .facts dd { margin-top: .3rem; font-weight: 550; font-size: .97rem; line-height: 1.45; }
 
 /* ---------- Stack ---------- */
-.stack { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
-.stack__group { padding: 1.2rem 1.25rem 1.3rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
-.stack__group--wide { grid-column: 1 / -1; }
+/* Mampostería: las tarjetas se apilan por columnas y no dejan huecos */
+.stack { columns: 2; column-gap: 1rem; }
+.stack__group { display: inline-block; width: 100%; margin-bottom: 1rem; break-inside: avoid; padding: 1.2rem 1.25rem 1.3rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+.stack__group--wide { column-span: all; }
 .stack__group h3 { font-size: .8rem; font-family: var(--mono); font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-bottom: .85rem; }
 .chips { display: flex; flex-wrap: wrap; gap: .45rem; }
 .chips li {
@@ -332,6 +344,23 @@ figcaption { margin-top: .6rem; font-size: .84rem; color: var(--muted); text-ali
 .project--secondary h3 { font-size: clamp(1.35rem, 2.6vw, 1.7rem); }
 .games { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .75rem; }
 .games img { width: 100%; aspect-ratio: 3 / 4; object-fit: contain; border-radius: 10px; border: 1px solid var(--border); background: var(--surface-2); }
+
+.subhead--projects { margin: 2.5rem 0 1rem; }
+.minis { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+.mini {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.25rem, 3vw, 1.75rem);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  transition: border-color .15s, transform .15s;
+}
+.mini:hover { border-color: var(--accent); transform: translateY(-2px); }
+.mini h4 { font-size: 1.25rem; line-height: 1.25; letter-spacing: -.01em; margin: 0; }
+.mini > p:not(.tag) { margin: .75rem 0 1.25rem; color: var(--muted); font-size: .96rem; }
+.mini .chips { margin-top: auto; }
 
 /* ---------- Líneas de tiempo ---------- */
 .timeline { display: grid; gap: 1.75rem; border-left: 2px solid var(--border); padding-left: 1.5rem; }
@@ -420,19 +449,34 @@ figcaption { margin-top: .6rem; font-size: .84rem; color: var(--muted); text-ali
 
 @media (max-width: 620px) {
   .brand__name { display: none; }
-  .stack { grid-template-columns: 1fr; }
+  .stack { columns: 1; }
+  .minis { grid-template-columns: 1fr; }
   .shots, .games { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hero__cta .btn, .contact__actions .btn { flex: 1 1 auto; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  * { transition: none !important; }
+  * { transition: none !important; animation: none !important; }
+  .mini:hover { transform: none; }
 }
 
 @media print {
   .header, .nav-toggle, .project__video, .footer a, .skip-link { display: none !important; }
   body { background: #fff; color: #000; }
   .section { padding: 1.25rem 0; }
-  .project, .stack__group, .facts > div { box-shadow: none; break-inside: avoid; }
+  .project, .mini, .stack__group, .facts > div { box-shadow: none; break-inside: avoid; }
 }
+
+/* ---------- Página 404 ---------- */
+.notfound {
+  min-height: 100vh;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: .75rem;
+  padding: 2rem;
+  text-align: center;
+}
+.notfound h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); }
+.notfound__en { color: var(--muted); margin-bottom: 1rem; }

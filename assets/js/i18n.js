@@ -13,6 +13,7 @@ window.I18N_EN = {
   "nav.education": "Education",
   "nav.contact": "Contact",
 
+  "hero.status": "Open to work",
   "hero.location": "Alcorcón, Madrid (Spain)",
   "hero.hello": "Hi, I'm",
   "hero.role": "Cross-platform application developer.",
@@ -85,6 +86,16 @@ window.I18N_EN = {
   "trigames.g3": "Snake",
   "trigames.g3alt": "A game of Snake",
   "trigames.g4alt": "A game of Flappy Bird",
+
+  "more.title": "Other personal projects",
+  "clips.tag": "Automation · AI",
+  "clips.title": "Automatic vertical clips",
+  "clips.desc": "An n8n workflow running in Docker that turns a long video into short clips: it transcribes the audio with Whisper, a Gemini model picks the moments with the most potential and FFmpeg crops them to vertical format with subtitles. The clips are published to TikTok through its official API with OAuth.",
+  "clips.techAria": "Clips project technologies",
+  "quant.tag": "Data · Python",
+  "quant.title": "Backtesting lab",
+  "quant.desc": "Research into systematic investment strategies on ETFs and cryptocurrencies: backtests with realistic costs, in-sample and out-of-sample splits, walk-forward analysis, Monte Carlo simulations and an overfitting correction (Deflated Sharpe) across more than 5,500 trials. It includes a paper-trading bot that reads public exchange data, with no API keys or real money.",
+  "quant.techAria": "Backtesting lab technologies",
 
   "exp.title": "Experience",
   "exp.j1role": "Application Developer",
