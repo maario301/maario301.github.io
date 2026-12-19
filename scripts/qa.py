@@ -33,8 +33,9 @@ class Collector(HTMLParser):
         for name in ("href", "src", "poster"):
             if a.get(name):
                 self.refs.append(a[name])
-        if a.get("srcset"):
-            self.refs += [p.strip().split(" ")[0] for p in a["srcset"].split(",")]
+        srcset = a.get("srcset") or ""
+        if srcset:
+            self.refs += [p.strip().split(" ")[0] for p in srcset.split(",")]
         for name, _ in attrs:
             if name == "style" or name.startswith("on"):
                 self.bad_attrs.append(f"<{tag} {name}=…>")
