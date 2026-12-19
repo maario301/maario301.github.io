@@ -46,7 +46,11 @@ python -m http.server 8000
 - Para actualizar el CV, sustituye los PDF de `assets/cv/` manteniendo los nombres de archivo.
 - El teléfono no se muestra en la web a propósito (solo aparece dentro del PDF del CV).
 
-## Desplegar en Netlify (sustituyendo el sitio actual)
+## Desplegar en GitHub Pages (despliegue actual)
+
+La web se publica en <https://maario301.github.io> desde el repositorio público `maario301/maario301.github.io` (rama `main`, carpeta raíz). Cada `git push` a ese repositorio la actualiza en uno o dos minutos. El fichero `.nojekyll` evita que GitHub procese el sitio con Jekyll. Las cabeceras de `netlify.toml` no se aplican en GitHub Pages.
+
+## Desplegar en Netlify (alternativa)
 
 Opción A, arrastrando la carpeta:
 

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mariomonzonportfolio.netlify.app/sitemap.xml
+Sitemap: https://maario301.github.io/sitemap.xml
