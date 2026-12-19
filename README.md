@@ -64,6 +64,14 @@ Estado a 19 de diciembre de 2026. Repásala si añades páginas, scripts o servi
 - **Sitemap y robots**: `sitemap.xml` incluye las dos páginas con sus versiones ES/EN; `robots.txt` lo referencia. Actualiza `lastmod` al cambiar contenido.
 - **404**: `404.html` propia, con `noindex`.
 
+## Comprobación automática (antes de cada push)
+
+```
+python scripts/qa.py
+```
+
+Sin dependencias. Falla (código 1) si hay enlaces locales rotos, scripts o `style=""` inline que la CSP bloquearía, claves `data-i18n` sin traducción al inglés, URL del sitemap sin página, la URL antigua de Netlify, un teléfono en el HTML o una página sin CSP. La idea es no tener que revisar a mano cada cambio: si pasa, lo básico está bien.
+
 ## Desplegar en GitHub Pages (despliegue actual)
 
 La web se publica en <https://maario301.github.io> desde el repositorio público `maario301/maario301.github.io` (rama `main`, carpeta raíz). Cada `git push` a ese repositorio la actualiza en uno o dos minutos. El fichero `.nojekyll` evita que GitHub procese el sitio con Jekyll. Las cabeceras de `netlify.toml` no se aplican en GitHub Pages.
