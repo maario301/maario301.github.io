@@ -2,6 +2,8 @@
 <html lang="es" data-theme="light">
 <head>
   <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mario Monzón Peso | Full Stack Developer Junior (DAM)</title>
   <meta name="description" content="Portfolio de Mario Monzón Peso, desarrollador de aplicaciones multiplataforma (DAM). Java, Kotlin, Python y AWS. Proyectos, experiencia, certificaciones y contacto.">
@@ -30,17 +32,7 @@
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 
-  <script>
-    /* Tema e idioma antes de pintar, para evitar parpadeos */
-    (function () {
-      var d = document.documentElement;
-      try {
-        var t = localStorage.getItem('theme');
-        if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-        d.setAttribute('data-theme', t);
-      } catch (e) {}
-    })();
-  </script>
+  <script src="assets/js/theme.js"></script>
   <link rel="stylesheet" href="assets/css/styles.css">
 
   <script type="application/ld+json">
@@ -370,7 +362,10 @@
   <footer class="footer">
     <div class="container footer__inner">
       <p>&copy; <span id="year">2026</span> Mario Monzón Peso</p>
-      <a href="#top" data-i18n="footer.top">Volver arriba</a>
+      <nav class="footer__links" aria-label="Pie" data-i18n-aria="footer.navAria">
+        <a href="privacidad.html" data-i18n="footer.legal">Privacidad y aviso legal</a>
+        <a href="#top" data-i18n="footer.top">Volver arriba</a>
+      </nav>
     </div>
   </footer>
 

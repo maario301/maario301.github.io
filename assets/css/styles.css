@@ -417,6 +417,7 @@ figcaption { margin-top: .6rem; font-size: .84rem; color: var(--muted); text-ali
 /* ---------- Pie ---------- */
 .footer { border-top: 1px solid var(--border); padding: 1.5rem 0; font-size: .9rem; color: var(--muted); }
 .footer__inner { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.footer__links { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
 
 /* ---------- Adaptación ---------- */
 @media (max-width: 860px) {
@@ -480,3 +481,18 @@ figcaption { margin-top: .6rem; font-size: .84rem; color: var(--muted); text-ali
 }
 .notfound h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); }
 .notfound__en { color: var(--muted); margin-bottom: 1rem; }
+.notfound__legal { margin-top: 1rem; font-size: .9rem; color: var(--muted); }
+
+/* ---------- Privacidad y aviso legal ---------- */
+.legal { padding: clamp(2.5rem, 7vw, 4.5rem) 0; }
+.legal__inner { max-width: 44rem; }
+.legal__head { margin-bottom: 2.5rem; }
+.legal__head h1 { font-size: clamp(1.9rem, 4.5vw, 2.6rem); letter-spacing: -.025em; }
+.legal__updated { margin-top: .5rem; color: var(--muted); font-size: .92rem; }
+.legal section + section { margin-top: 2.25rem; padding-top: 2.25rem; border-top: 1px solid var(--border); }
+.legal h2 { font-size: 1.2rem; margin-bottom: .75rem; }
+.legal p + p { margin-top: .75rem; }
+.legal a { overflow-wrap: anywhere; }
+.legal__list { padding-left: 1.2rem; list-style: disc; }
+.legal__list li + li { margin-top: .6rem; }
+

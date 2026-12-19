@@ -6,4 +6,10 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://maario301.github.io/?lang=es"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maario301.github.io/?lang=en"/>
   </url>
+  <url>
+    <loc>https://maario301.github.io/privacidad.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://maario301.github.io/privacidad.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maario301.github.io/privacidad.html?lang=en"/>
+  </url>
 </urlset>
